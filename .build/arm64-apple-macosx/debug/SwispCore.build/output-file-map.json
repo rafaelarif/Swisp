@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/primary.swiftdeps"
+  },
+  "/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/ANSIParser.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.dia"
+  },
+  "/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/PatternDetector.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.dia"
+  },
+  "/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/ShellProcess.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.dia"
+  }
+}

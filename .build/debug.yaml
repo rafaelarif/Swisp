@@ -1,0 +1,168 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "Swisp-arm64-apple-macosx-debug.exe": ["<Swisp-arm64-apple-macosx-debug.exe>"]
+  "Swisp-arm64-apple-macosx-debug.module": ["<Swisp-arm64-apple-macosx-debug.module>"]
+  "SwispCore-arm64-apple-macosx-debug.module": ["<SwispCore-arm64-apple-macosx-debug.module>"]
+  "SwispCoreTests-arm64-apple-macosx-debug.module": ["<SwispCoreTests-arm64-apple-macosx-debug.module>"]
+  "SwispPackageTests-arm64-apple-macosx-debug.module": ["<SwispPackageTests-arm64-apple-macosx-debug.module>"]
+  "SwispPackageTests-arm64-apple-macosx-debug.test": ["<SwispPackageTests-arm64-apple-macosx-debug.test>"]
+  "main": ["<Swisp-arm64-apple-macosx-debug.exe>","<Swisp-arm64-apple-macosx-debug.module>","<SwispCore-arm64-apple-macosx-debug.module>"]
+  "test": ["<Swisp-arm64-apple-macosx-debug.exe>","<Swisp-arm64-apple-macosx-debug.module>","<SwispCore-arm64-apple-macosx-debug.module>","<SwispCoreTests-arm64-apple-macosx-debug.module>","<SwispPackageTests-arm64-apple-macosx-debug.test>"]
+default: "main"
+nodes:
+  "/Users/rafaelarif/Documents/Swisp/Sources/Swisp/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/rafaelarif/Documents/Swisp/Tests/SwispCoreTests/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp":
+    is-mutated: true
+commands:
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp-entitlement.plist"]
+    description: "Write auxiliary file /Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp-entitlement.plist"
+
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/AppDelegate.swift","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/CommandInputField.swift","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/MainWindowController.swift","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/TerminalViewController.swift","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/main.swift"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/sources"]
+    description: "Write auxiliary file /Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/sources"
+
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.swift.o"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.product/Objects.LinkFileList"
+
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/ANSIParser.swift","/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/PatternDetector.swift","/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/ShellProcess.swift"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/sources"]
+    description: "Write auxiliary file /Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/sources"
+
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/rafaelarif/Documents/Swisp/Tests/SwispCoreTests/ANSIParserTests.swift","/Users/rafaelarif/Documents/Swisp/Tests/SwispCoreTests/PatternDetectorTests.swift","/Users/rafaelarif/Documents/Swisp/Tests/SwispCoreTests/ShellProcessTests.swift"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/sources"]
+    description: "Write auxiliary file /Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/sources"
+
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.derived/runner.swift"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/sources"]
+    description: "Write auxiliary file /Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/sources"
+
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.derived/runner.swift":
+    tool: test-entry-point-tool
+    inputs: []
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.derived/runner.swift"]
+
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/ANSIParserTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/PatternDetectorTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/ShellProcessTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner.swift.o"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.product/Objects.LinkFileList"
+
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<Swisp-arm64-apple-macosx-debug.exe>":
+    tool: phony
+    inputs: ["<Swisp-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    outputs: ["<Swisp-arm64-apple-macosx-debug.exe>"]
+
+  "<Swisp-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/Swisp.swiftmodule"]
+    outputs: ["<Swisp-arm64-apple-macosx-debug.module>"]
+
+  "<SwispCore-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCore.swiftmodule"]
+    outputs: ["<SwispCore-arm64-apple-macosx-debug.module>"]
+
+  "<SwispCoreTests-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/ANSIParserTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/PatternDetectorTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/ShellProcessTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCoreTests.swiftmodule"]
+    outputs: ["<SwispCoreTests-arm64-apple-macosx-debug.module>"]
+
+  "<SwispPackageTests-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispPackageTests.swiftmodule"]
+    outputs: ["<SwispPackageTests-arm64-apple-macosx-debug.module>"]
+
+  "<SwispPackageTests-arm64-apple-macosx-debug.test>":
+    tool: phony
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.xctest/Contents/MacOS/SwispPackageTests"]
+    outputs: ["<SwispPackageTests-arm64-apple-macosx-debug.test>"]
+
+  "C.Swisp-arm64-apple-macosx-debug.exe":
+    tool: shell
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.product/Objects.LinkFileList"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/Swisp"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug","-o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp","-module-name","Swisp","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_Swisp_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx13.0","-framework","AppKit","-framework","Cocoa","-Xlinker","-add_ast_path","-Xlinker","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/Swisp.swiftmodule","-Xlinker","-add_ast_path","-Xlinker","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCore.swiftmodule","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.Swisp-arm64-apple-macosx-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp-entitlement.plist"]
+    outputs: ["<Swisp-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/Swisp"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp-entitlement.plist","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp"]
+
+  "C.Swisp-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/rafaelarif/Documents/Swisp/Sources/Swisp/AppDelegate.swift","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/CommandInputField.swift","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/MainWindowController.swift","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/TerminalViewController.swift","/Users/rafaelarif/Documents/Swisp/Sources/Swisp/main.swift","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCore.swiftmodule","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/sources"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/Swisp.swiftmodule"]
+    description: "Compiling Swift Module 'Swisp' (5 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","Swisp","-emit-dependencies","-emit-module","-emit-module-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/Swisp.swiftmodule","-output-file-map","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/output-file-map.json","-incremental","-c","@/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/sources","-I","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j10","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","Swisp_main","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","swisp"]
+
+  "C.SwispCore-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/ANSIParser.swift","/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/PatternDetector.swift","/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/ShellProcess.swift","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/sources"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCore.swiftmodule"]
+    description: "Compiling Swift Module 'SwispCore' (3 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","SwispCore","-emit-dependencies","-emit-module","-emit-module-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCore.swiftmodule","-output-file-map","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/output-file-map.json","-parse-as-library","-incremental","-c","@/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/sources","-I","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j10","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/include/SwispCore-Swift.h","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","swisp"]
+
+  "C.SwispCoreTests-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/rafaelarif/Documents/Swisp/Tests/SwispCoreTests/ANSIParserTests.swift","/Users/rafaelarif/Documents/Swisp/Tests/SwispCoreTests/PatternDetectorTests.swift","/Users/rafaelarif/Documents/Swisp/Tests/SwispCoreTests/ShellProcessTests.swift","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCore.swiftmodule","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/sources"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/ANSIParserTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/PatternDetectorTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/ShellProcessTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCoreTests.swiftmodule"]
+    description: "Compiling Swift Module 'SwispCoreTests' (3 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","SwispCoreTests","-emit-dependencies","-emit-module","-emit-module-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCoreTests.swiftmodule","-output-file-map","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/output-file-map.json","-parse-as-library","-incremental","-c","@/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/sources","-I","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx14.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j10","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","swisp"]
+
+  "C.SwispPackageTests-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.derived/runner.swift","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCoreTests.swiftmodule","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/sources"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispPackageTests.swiftmodule"]
+    description: "Compiling Swift Module 'SwispPackageTests' (1 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","SwispPackageTests","-emit-dependencies","-emit-module","-emit-module-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispPackageTests.swiftmodule","-output-file-map","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/output-file-map.json","-parse-as-library","-incremental","-c","@/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/sources","-I","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j10","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/include/SwispPackageTests-Swift.h","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","swisp"]
+
+  "C.SwispPackageTests-arm64-apple-macosx-debug.test":
+    tool: shell
+    inputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ANSIParser.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/PatternDetector.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/ShellProcess.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/ANSIParserTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/PatternDetectorTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCoreTests.build/ShellProcessTests.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner.swift.o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.product/Objects.LinkFileList"]
+    outputs: ["/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.xctest/Contents/MacOS/SwispPackageTests"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/SwispPackageTests.xctest/Contents/MacOS/SwispPackageTests"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug","-o","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.xctest/Contents/MacOS/SwispPackageTests","-module-name","SwispPackageTests","-Xlinker","-no_warn_duplicate_libraries","-Xlinker","-bundle","-Xlinker","-rpath","-Xlinker","@loader_path/../../../","@/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx14.0","-Xlinker","-add_ast_path","-Xlinker","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCore.swiftmodule","-Xlinker","-add_ast_path","-Xlinker","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispCoreTests.swiftmodule","-Xlinker","-add_ast_path","-Xlinker","/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Modules/SwispPackageTests.swiftmodule","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/rafaelarif/Documents/Swisp/Sources/Swisp/","/Users/rafaelarif/Documents/Swisp/Sources/SwispCore/","/Users/rafaelarif/Documents/Swisp/Tests/SwispCoreTests/","/Users/rafaelarif/Documents/Swisp/Package.swift","/Users/rafaelarif/Documents/Swisp/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

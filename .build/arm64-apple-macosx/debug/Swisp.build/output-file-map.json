@@ -1,0 +1,40 @@
+{
+  "": {
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/primary.swiftdeps"
+  },
+  "/Users/rafaelarif/Documents/Swisp/Sources/Swisp/AppDelegate.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/AppDelegate.dia"
+  },
+  "/Users/rafaelarif/Documents/Swisp/Sources/Swisp/CommandInputField.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/CommandInputField.dia"
+  },
+  "/Users/rafaelarif/Documents/Swisp/Sources/Swisp/MainWindowController.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/MainWindowController.dia"
+  },
+  "/Users/rafaelarif/Documents/Swisp/Sources/Swisp/TerminalViewController.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/TerminalViewController.dia"
+  },
+  "/Users/rafaelarif/Documents/Swisp/Sources/Swisp/main.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/Swisp.build/main.dia"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/primary.swiftdeps"
+  },
+  "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner.d",
+    "object": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispPackageTests.build/runner.dia"
+  }
+}

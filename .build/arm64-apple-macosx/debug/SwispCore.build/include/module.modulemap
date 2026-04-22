@@ -1,0 +1,3 @@
+module SwispCore {
+    header "/Users/rafaelarif/Documents/Swisp/.build/arm64-apple-macosx/debug/SwispCore.build/include/SwispCore-Swift.h"
+}
